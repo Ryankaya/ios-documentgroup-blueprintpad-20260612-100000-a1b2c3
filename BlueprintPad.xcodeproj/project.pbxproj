@@ -1,0 +1,418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07FE154AF64A87F50D376529 /* InspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 053FF1C615D69CA9C19F6F69 /* InspectorView.swift */; };
+		102A2A6B887A100B77D3F179 /* StylePanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A4B1BA534DD826602CE7157 /* StylePanelView.swift */; };
+		1D1B3992A4021F60D4E78602 /* ExportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1948B06B461E49E438312E /* ExportViewModel.swift */; };
+		65AF169DB7496CC2E5E1FBF7 /* BlueprintDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECAA0BE5F2D8382EECD8858B /* BlueprintDocument.swift */; };
+		779C742BCCBED3349A29440C /* CanvasViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E8A83B9909EB50B7D226492 /* CanvasViewModel.swift */; };
+		84A3D72532CFF2324305BEF4 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C4AD51C5115E79152FF2619 /* ExportView.swift */; };
+		8869CBECCA7239B9E2166782 /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30AC18F3107337F72554A3B9 /* CanvasView.swift */; };
+		9AC4681D454841B9191840C2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4213A7F76081A4EACCE7E692 /* Assets.xcassets */; };
+		9FA938F8A544197C649F522D /* ToolPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DC46F3423CB7B484E6E864D /* ToolPaletteView.swift */; };
+		AA11FA1F62A2539DC9A9E4BD /* CanvasTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60CA71A264A52B0D909DF14 /* CanvasTabView.swift */; };
+		C99FC5F6A494624C7739EDB3 /* BlueprintPadApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F64A916D2732E810D1F99B7A /* BlueprintPadApp.swift */; };
+		D979756000C9E6483A15B7F6 /* LayersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9437EA6BBE69149C3187EB4B /* LayersView.swift */; };
+		EAEAB24B3CD7AEC7B21C3842 /* CanvasElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBFE13F83BBEDB64BA33838 /* CanvasElement.swift */; };
+		EE51B3CE6B01935491F377D2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CB8D0E82C851FCA8DEA0F5C /* ContentView.swift */; };
+		F9AAF9070CF73EDFBE0D4FB9 /* DrawingTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DAE0C868A5FC64557B64632 /* DrawingTool.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		053FF1C615D69CA9C19F6F69 /* InspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectorView.swift; sourceTree = "<group>"; };
+		1243BF51A7A5BBB32CD53C7E /* BlueprintPad.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BlueprintPad.entitlements; sourceTree = "<group>"; };
+		1DC46F3423CB7B484E6E864D /* ToolPaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolPaletteView.swift; sourceTree = "<group>"; };
+		30AC18F3107337F72554A3B9 /* CanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasView.swift; sourceTree = "<group>"; };
+		3A4B1BA534DD826602CE7157 /* StylePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StylePanelView.swift; sourceTree = "<group>"; };
+		4213A7F76081A4EACCE7E692 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5C4AD51C5115E79152FF2619 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		6DBFE13F83BBEDB64BA33838 /* CanvasElement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasElement.swift; sourceTree = "<group>"; };
+		8CB8D0E82C851FCA8DEA0F5C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8DAE0C868A5FC64557B64632 /* DrawingTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingTool.swift; sourceTree = "<group>"; };
+		90CCC3376A44D86037FF3ED1 /* BlueprintPad.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BlueprintPad.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9437EA6BBE69149C3187EB4B /* LayersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayersView.swift; sourceTree = "<group>"; };
+		9E8A83B9909EB50B7D226492 /* CanvasViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasViewModel.swift; sourceTree = "<group>"; };
+		D60CA71A264A52B0D909DF14 /* CanvasTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasTabView.swift; sourceTree = "<group>"; };
+		DA1948B06B461E49E438312E /* ExportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportViewModel.swift; sourceTree = "<group>"; };
+		E11132CB2B32F44140A2F293 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		ECAA0BE5F2D8382EECD8858B /* BlueprintDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintDocument.swift; sourceTree = "<group>"; };
+		F64A916D2732E810D1F99B7A /* BlueprintPadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintPadApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		290DD86712A9D00310097B8B /* LayersTab */ = {
+			isa = PBXGroup;
+			children = (
+				9437EA6BBE69149C3187EB4B /* LayersView.swift */,
+			);
+			path = LayersTab;
+			sourceTree = "<group>";
+		};
+		44407E5091908732EFDF3E9A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				90CCC3376A44D86037FF3ED1 /* BlueprintPad.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		623A02D163BC9958ECA81007 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				ECAA0BE5F2D8382EECD8858B /* BlueprintDocument.swift */,
+				6DBFE13F83BBEDB64BA33838 /* CanvasElement.swift */,
+				8DAE0C868A5FC64557B64632 /* DrawingTool.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		808322609CB0226A0DA7EB47 /* CanvasTab */ = {
+			isa = PBXGroup;
+			children = (
+				D60CA71A264A52B0D909DF14 /* CanvasTabView.swift */,
+				30AC18F3107337F72554A3B9 /* CanvasView.swift */,
+				3A4B1BA534DD826602CE7157 /* StylePanelView.swift */,
+				1DC46F3423CB7B484E6E864D /* ToolPaletteView.swift */,
+			);
+			path = CanvasTab;
+			sourceTree = "<group>";
+		};
+		8EA47548833CBFA3E3C3977E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				9E8A83B9909EB50B7D226492 /* CanvasViewModel.swift */,
+				DA1948B06B461E49E438312E /* ExportViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		8F704E6D9E304CC7EDA23B8D /* BlueprintPad */ = {
+			isa = PBXGroup;
+			children = (
+				4213A7F76081A4EACCE7E692 /* Assets.xcassets */,
+				1243BF51A7A5BBB32CD53C7E /* BlueprintPad.entitlements */,
+				F64A916D2732E810D1F99B7A /* BlueprintPadApp.swift */,
+				E11132CB2B32F44140A2F293 /* Info.plist */,
+				623A02D163BC9958ECA81007 /* Models */,
+				8EA47548833CBFA3E3C3977E /* ViewModels */,
+				AA013B7460A7A8796EDF785B /* Views */,
+			);
+			path = BlueprintPad;
+			sourceTree = "<group>";
+		};
+		9896CB5E468FE484E223D3E1 = {
+			isa = PBXGroup;
+			children = (
+				8F704E6D9E304CC7EDA23B8D /* BlueprintPad */,
+				44407E5091908732EFDF3E9A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A37EF22B26414099EC910C35 /* InspectorTab */ = {
+			isa = PBXGroup;
+			children = (
+				053FF1C615D69CA9C19F6F69 /* InspectorView.swift */,
+			);
+			path = InspectorTab;
+			sourceTree = "<group>";
+		};
+		AA013B7460A7A8796EDF785B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8CB8D0E82C851FCA8DEA0F5C /* ContentView.swift */,
+				808322609CB0226A0DA7EB47 /* CanvasTab */,
+				DFD293227AE7EAF25AB404C1 /* ExportTab */,
+				A37EF22B26414099EC910C35 /* InspectorTab */,
+				290DD86712A9D00310097B8B /* LayersTab */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DFD293227AE7EAF25AB404C1 /* ExportTab */ = {
+			isa = PBXGroup;
+			children = (
+				5C4AD51C5115E79152FF2619 /* ExportView.swift */,
+			);
+			path = ExportTab;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A7F83689FE4C22C1CB69BC13 /* BlueprintPad */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05642BD4EA61F471381CA88B /* Build configuration list for PBXNativeTarget "BlueprintPad" */;
+			buildPhases = (
+				58D8AC0178FC5A102FA0F77B /* Sources */,
+				A7E28BD23418BAB0CA7230C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BlueprintPad;
+			packageProductDependencies = (
+			);
+			productName = BlueprintPad;
+			productReference = 90CCC3376A44D86037FF3ED1 /* BlueprintPad.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1855A033AC92FE590C3F040 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A7F83689FE4C22C1CB69BC13 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = E5548D73BE0736B4B18F356A /* Build configuration list for PBXProject "BlueprintPad" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9896CB5E468FE484E223D3E1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A7F83689FE4C22C1CB69BC13 /* BlueprintPad */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A7E28BD23418BAB0CA7230C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9AC4681D454841B9191840C2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		58D8AC0178FC5A102FA0F77B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65AF169DB7496CC2E5E1FBF7 /* BlueprintDocument.swift in Sources */,
+				C99FC5F6A494624C7739EDB3 /* BlueprintPadApp.swift in Sources */,
+				EAEAB24B3CD7AEC7B21C3842 /* CanvasElement.swift in Sources */,
+				AA11FA1F62A2539DC9A9E4BD /* CanvasTabView.swift in Sources */,
+				8869CBECCA7239B9E2166782 /* CanvasView.swift in Sources */,
+				779C742BCCBED3349A29440C /* CanvasViewModel.swift in Sources */,
+				EE51B3CE6B01935491F377D2 /* ContentView.swift in Sources */,
+				F9AAF9070CF73EDFBE0D4FB9 /* DrawingTool.swift in Sources */,
+				84A3D72532CFF2324305BEF4 /* ExportView.swift in Sources */,
+				1D1B3992A4021F60D4E78602 /* ExportViewModel.swift in Sources */,
+				07FE154AF64A87F50D376529 /* InspectorView.swift in Sources */,
+				D979756000C9E6483A15B7F6 /* LayersView.swift in Sources */,
+				102A2A6B887A100B77D3F179 /* StylePanelView.swift in Sources */,
+				9FA938F8A544197C649F522D /* ToolPaletteView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5DD86744F302C6CC629DEBE8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E1DF169B4C1946A773C327C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BlueprintPad/BlueprintPad.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = BlueprintPad/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.blueprintpad;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E777FD23F42059AE873CA23E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EF0F93FC17A00F7E67AC2C35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BlueprintPad/BlueprintPad.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = BlueprintPad/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.blueprintpad;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05642BD4EA61F471381CA88B /* Build configuration list for PBXNativeTarget "BlueprintPad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1DF169B4C1946A773C327C1 /* Debug */,
+				EF0F93FC17A00F7E67AC2C35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E5548D73BE0736B4B18F356A /* Build configuration list for PBXProject "BlueprintPad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E777FD23F42059AE873CA23E /* Debug */,
+				5DD86744F302C6CC629DEBE8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1855A033AC92FE590C3F040 /* Project object */;
+}
